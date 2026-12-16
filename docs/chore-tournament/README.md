@@ -3,8 +3,8 @@
 GitHub Actions が確認した日付と、`data/startgg/events/Japan/YYYY/MM/DD` の存在状況を記録します。
 
 - 集計開始日: `2018-12-29`
-- 集計終了日: `2026-12-15`
-- 最終更新 (UTC): `2026-12-15 13:33:08 UTC`
+- 集計終了日: `2026-12-16`
+- 最終更新 (UTC): `2026-12-16 08:13:42 UTC`
 
 | Date | Folder Exists | Checked By GitHub Actions | Last Checked At (JST) | Workflow |
 | --- | --- | --- | --- | --- |
@@ -2915,5 +2915,6 @@ GitHub Actions が確認した日付と、`data/startgg/events/Japan/YYYY/MM/DD`
 | 2026-12-11 | yes | yes | 2026-12-13 16:11:16 JST | update_tournament |
 | 2026-12-12 | yes | yes | 2026-12-14 16:17:33 JST | update_tournament |
 | 2026-12-13 | yes | yes | 2026-12-15 22:33:08 JST | update_tournament |
-| 2026-12-14 | yes | yes | 2026-12-15 22:33:08 JST | update_tournament |
-| 2026-12-15 | yes | yes | 2026-12-15 22:33:08 JST | update_tournament |
+| 2026-12-14 | yes | yes | 2026-12-16 17:13:42 JST | update_tournament |
+| 2026-12-15 | yes | yes | 2026-12-16 17:13:42 JST | update_tournament |
+| 2026-12-16 | no | yes | 2026-12-16 17:13:42 JST | update_tournament |
