@@ -4139,7 +4139,7 @@
       "set_id": 111341120,
       "winner_id": 1845383,
       "loser_id": 1846734,
-      "winner_score": 2,
+      "winner_score": 3,
       "loser_score": 2,
       "round_text": "Final",
       "round": 4,
@@ -4148,7 +4148,7 @@
       "wave": null,
       "dq": false,
       "cancel": false,
-      "state": 2,
+      "state": 3,
       "details": [
         {
           "game_id": 43230760,
@@ -4241,8 +4241,8 @@
         {
           "game_id": 43230831,
           "order_num": 5,
-          "winner_id": null,
-          "entrant1_score": null,
+          "winner_id": 1845383,
+          "entrant1_score": 0,
           "entrant2_score": null,
           "stage": "Small Battlefield",
           "selections": [
