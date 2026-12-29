@@ -110,7 +110,7 @@
       "winner_id": 2721427,
       "loser_id": 1820648,
       "winner_score": 3,
-      "loser_score": 0,
+      "loser_score": 1,
       "round_text": "Grand Final Reset",
       "round": 6,
       "phase": "1",
@@ -124,7 +124,7 @@
           "game_id": 43371147,
           "order_num": 1,
           "winner_id": 2721427,
-          "entrant1_score": null,
+          "entrant1_score": 0,
           "entrant2_score": 0,
           "stage": null,
           "selections": [
@@ -167,8 +167,8 @@
         {
           "game_id": 43371149,
           "order_num": 3,
-          "winner_id": 2721427,
-          "entrant1_score": null,
+          "winner_id": 1820648,
+          "entrant1_score": 0,
           "entrant2_score": 0,
           "stage": null,
           "selections": [
@@ -180,7 +180,29 @@
             },
             {
               "user_id": 2721427,
-              "selection_id": 65315886,
+              "selection_id": 65345885,
+              "character_id": 1747,
+              "character_name": "Min Min"
+            }
+          ]
+        },
+        {
+          "game_id": 43390203,
+          "order_num": 4,
+          "winner_id": 2721427,
+          "entrant1_score": null,
+          "entrant2_score": 0,
+          "stage": null,
+          "selections": [
+            {
+              "user_id": 1820648,
+              "selection_id": 65345886,
+              "character_id": 1336,
+              "character_name": "Wii Fit Trainer"
+            },
+            {
+              "user_id": 2721427,
+              "selection_id": 65345887,
               "character_id": 1274,
               "character_name": "Captain Falcon"
             }
