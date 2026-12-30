@@ -2896,7 +2896,96 @@
       "dq": false,
       "cancel": false,
       "state": 3,
-      "details": []
+      "details": [
+        {
+          "game_id": 43414614,
+          "order_num": 1,
+          "winner_id": 2962216,
+          "entrant1_score": 0,
+          "entrant2_score": 0,
+          "stage": null,
+          "selections": [
+            {
+              "user_id": 2962216,
+              "selection_id": 65383317,
+              "character_id": 1301,
+              "character_name": "Luigi"
+            },
+            {
+              "user_id": 676287,
+              "selection_id": 65383318,
+              "character_id": 1304,
+              "character_name": "Marth"
+            }
+          ]
+        },
+        {
+          "game_id": 43414615,
+          "order_num": 2,
+          "winner_id": 2962216,
+          "entrant1_score": 0,
+          "entrant2_score": null,
+          "stage": null,
+          "selections": [
+            {
+              "user_id": 2962216,
+              "selection_id": 65383319,
+              "character_id": 1301,
+              "character_name": "Luigi"
+            },
+            {
+              "user_id": 676287,
+              "selection_id": 65383320,
+              "character_id": 1304,
+              "character_name": "Marth"
+            }
+          ]
+        },
+        {
+          "game_id": 43414616,
+          "order_num": 3,
+          "winner_id": 676287,
+          "entrant1_score": null,
+          "entrant2_score": 0,
+          "stage": null,
+          "selections": [
+            {
+              "user_id": 2962216,
+              "selection_id": 65383321,
+              "character_id": 1301,
+              "character_name": "Luigi"
+            },
+            {
+              "user_id": 676287,
+              "selection_id": 65383322,
+              "character_id": 1322,
+              "character_name": "Ridley"
+            }
+          ]
+        },
+        {
+          "game_id": 43414617,
+          "order_num": 4,
+          "winner_id": 2962216,
+          "entrant1_score": 0,
+          "entrant2_score": null,
+          "stage": null,
+          "selections": [
+            {
+              "user_id": 2962216,
+              "selection_id": 65383323,
+              "character_id": 1301,
+              "character_name": "Luigi"
+            },
+            {
+              "user_id": 676287,
+              "selection_id": 65383324,
+              "character_id": 1322,
+              "character_name": "Ridley"
+            }
+          ]
+        }
+      ]
     },
     {
       "set_id": 111539557,
