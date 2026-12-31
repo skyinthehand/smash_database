@@ -3,8 +3,8 @@
 GitHub Actions が確認した日付と、`data/startgg/events/Japan/YYYY/MM/DD` の存在状況を記録します。
 
 - 集計開始日: `2018-12-29`
-- 集計終了日: `2026-12-31`
-- 最終更新 (UTC): `2026-12-30 23:03:03 UTC`
+- 集計終了日: `2027-01-01`
+- 最終更新 (UTC): `2026-12-31 22:55:34 UTC`
 
 | Date | Folder Exists | Checked By GitHub Actions | Last Checked At (JST) | Workflow |
 | --- | --- | --- | --- | --- |
@@ -2923,13 +2923,14 @@ GitHub Actions が確認した日付と、`data/startgg/events/Japan/YYYY/MM/DD`
 | 2026-12-19 | yes | yes | 2026-12-21 05:53:09 JST | update_tournament |
 | 2026-12-20 | yes | yes | 2026-12-22 08:53:56 JST | update_tournament |
 | 2026-12-21 | yes | yes | 2026-12-23 07:36:25 JST | update_tournament |
-| 2026-12-22 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-23 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-24 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-25 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-26 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-27 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-28 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-29 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-30 | yes | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
-| 2026-12-31 | no | yes | 2026-12-31 08:03:03 JST | update_tournament(incomplete) |
+| 2026-12-22 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-23 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-24 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-25 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-26 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-27 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-28 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-29 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-30 | yes | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2026-12-31 | no | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
+| 2027-01-01 | no | yes | 2027-01-01 07:55:34 JST | update_tournament(incomplete) |
